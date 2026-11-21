@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Shape repeating echoes with delay and feedback controls and hear the result.">
+  <title>Tape Delay Feedback Lab</title>
+  <link rel="stylesheet" href="./style.css">
+  <script type="module" src="./app.mjs"></script>
+</head>
+<body>
+<main>
+  <div class="heading">
+    <div><h1>Tape Delay Feedback Lab</h1><p>Shape repeating echoes with delay and feedback controls and hear the result.</p></div>
+    <a href="https://github.com/netcodermike/tape-delay-feedback-lab">Project source ↗</a>
+  </div>
+  <div class="workspace">
+    <section class="panel stage" aria-label="Project workspace">
+      <canvas width="760" height="370" aria-label="Echo amplitudes plotted against time"></canvas>
+      <p id="reading" role="status"></p>
+    </section>
+    <section class="panel controls" aria-label="Controls">
+      <form id="settings"><label for="delay">Delay interval<output id="delay-value" for="delay"></output><input id="delay" type="range" min="80" max="500" value="220"></label><label for="feedback">Feedback<output id="feedback-value" for="feedback"></output><input id="feedback" type="range" min="0" max="88" value="65"></label><button id="listen" type="button">Play echo pattern</button><p>Each echo multiplies the previous gain by the feedback fraction.</p></form>
+    </section>
+  </div>
+</main>
+</body>
+</html>

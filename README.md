@@ -21,3 +21,11 @@ Echo level changes the returned echoes while keeping the dry tap at full scale. 
 Run the following command with Node.js 22 or newer.
 
     node --test
+
+## Echo tails (browser)
+
+Compare the last displayed repeat as feedback changes. The preview caps at 13 repeats.
+
+Choose **Capture A** below the workspace, adjust the controls, then choose **Capture B**. The two snapshots stay fixed while you experiment. Replace B to try another variation. A new A starts a fresh pair. Clear pair discards both without changing the current view. Captures are local to this page and disappear on reload.
+
+![Two captured browser results](docs/comparison.webp)
